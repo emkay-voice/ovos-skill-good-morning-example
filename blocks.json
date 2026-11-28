@@ -1,0 +1,221 @@
+{
+ "emkayBlocks": 1,
+ "title": "Good morning",
+ "author": "emkay-voice",
+ "description": "Says good morning and today's date at seven on weekdays – a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+ "langs": [
+  "en-US",
+  "da-DK",
+  "de-DE",
+  "nl-NL",
+  "fr-FR",
+  "es-ES",
+  "it-IT",
+  "pt-BR",
+  "pt-PT",
+  "ca-ES",
+  "gl-ES",
+  "eu-ES"
+ ],
+ "myBlocks": [],
+ "skillId": "ovos-skill-good-morning-example.emkay-voice",
+ "workspace": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "emkay_every_day",
+     "id": ":0X_AWL}-e9%iR_Vf:OP",
+     "x": 30,
+     "y": 30,
+     "fields": {
+      "HOUR": 7,
+      "MINUTE": 0,
+      "WEEKDAYS": true
+     },
+     "inputs": {
+      "DO": {
+       "block": {
+        "type": "controls_if",
+        "id": "+^,Anl#H*Am0e,gWF-M~",
+        "extraState": {
+         "hasElse": true
+        },
+        "inputs": {
+         "IF0": {
+          "block": {
+           "type": "emkay_setting_value",
+           "id": "5]aKZGgBy+X)DIhW(k/A",
+           "fields": {
+            "KEY": "say_the_date"
+           }
+          }
+         },
+         "DO0": {
+          "block": {
+           "type": "variables_set",
+           "id": "o6VReSl3(I]`G$0KI`cK",
+           "fields": {
+            "VAR": {
+             "id": "v_date"
+            }
+           },
+           "inputs": {
+            "VALUE": {
+             "block": {
+              "type": "emkay_today",
+              "id": "-y4j9p{f+3*UBR)7LfWy"
+             }
+            }
+           },
+           "next": {
+            "block": {
+             "type": "emkay_say",
+             "id": "OIrHf@i-L[OiJaH6VcT;",
+             "data": "{\"da-DK\": \"Godmorgen! I dag er det {date}.\", \"en-US\": \"Good morning! Today is {date}.\", \"de-DE\": \"Guten Morgen! Heute ist {date}.\", \"nl-NL\": \"Goedemorgen! Vandaag is het {date}.\", \"fr-FR\": \"Bonjour ! Aujourd'hui, nous sommes {date}.\", \"es-ES\": \"¡Buenos días! Hoy es {date}.\", \"it-IT\": \"Buongiorno! Oggi è {date}.\", \"pt-BR\": \"Bom dia! Hoje é {date}.\", \"pt-PT\": \"Bom dia! Hoje é {date}.\", \"ca-ES\": \"Bon dia! Avui és {date}.\", \"gl-ES\": \"Bos días! Hoxe é {date}.\", \"eu-ES\": \"Egun on! Gaur {date} da.\"}",
+             "fields": {
+              "TEXT": "Hello!"
+             }
+            }
+           }
+          }
+         },
+         "ELSE": {
+          "block": {
+           "type": "emkay_say",
+           "id": "jPcls2bwx;^8%busO0z9",
+           "data": "{\"da-DK\": \"Godmorgen!\", \"en-US\": \"Good morning!\", \"de-DE\": \"Guten Morgen!\", \"nl-NL\": \"Goedemorgen!\", \"fr-FR\": \"Bonjour !\", \"es-ES\": \"¡Buenos días!\", \"it-IT\": \"Buongiorno!\", \"pt-BR\": \"Bom dia!\", \"pt-PT\": \"Bom dia!\", \"ca-ES\": \"Bon dia!\", \"gl-ES\": \"Bos días!\", \"eu-ES\": \"Egun on!\"}",
+           "fields": {
+            "TEXT": "Good morning!"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "emkay_when_said",
+     "id": "K1i-I(%=etPsk/f!LB,{",
+     "x": 30,
+     "y": 230,
+     "inputs": {
+      "SENTENCES": {
+       "block": {
+        "type": "emkay_sentence",
+        "id": "je-RUH`msUm.`rjf2=j.",
+        "data": "{\"da-DK\": \"hvilken dag er det\", \"en-US\": \"what day is it\", \"de-DE\": \"welcher tag ist heute\", \"nl-NL\": \"welke dag is het\", \"fr-FR\": \"quel jour sommes-nous\", \"es-ES\": \"qué día es hoy\", \"it-IT\": \"che giorno è oggi\", \"pt-BR\": \"que dia é hoje\", \"pt-PT\": \"que dia é hoje\", \"ca-ES\": \"quin dia és avui\", \"gl-ES\": \"que día é hoxe\", \"eu-ES\": \"zer egun da gaur\"}",
+        "fields": {
+         "TEXT": "hello"
+        }
+       }
+      },
+      "DO": {
+       "block": {
+        "type": "variables_set",
+        "id": "=Si+MntF{bE/Yu_ap5[`",
+        "fields": {
+         "VAR": {
+          "id": "v_date"
+         }
+        },
+        "inputs": {
+         "VALUE": {
+          "block": {
+           "type": "emkay_today",
+           "id": "p(B[)`Z/H*td]:qm$$xV"
+          }
+         }
+        },
+        "next": {
+         "block": {
+          "type": "emkay_say",
+          "id": "k7utyQQ{Yc?,HL1k0w-F",
+          "data": "{\"da-DK\": \"I dag er det {date}.\", \"en-US\": \"Today is {date}.\", \"de-DE\": \"Heute ist {date}.\", \"nl-NL\": \"Vandaag is het {date}.\", \"fr-FR\": \"Nous sommes {date}.\", \"es-ES\": \"Hoy es {date}.\", \"it-IT\": \"Oggi è {date}.\", \"pt-BR\": \"Hoje é {date}.\", \"pt-PT\": \"Hoje é {date}.\", \"ca-ES\": \"Avui és {date}.\", \"gl-ES\": \"Hoxe é {date}.\", \"eu-ES\": \"Gaur {date} da.\"}",
+          "fields": {
+           "TEXT": "Hello!"
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "emkay_setting",
+     "id": "v+7ucnM)pQXf?2OLl8O|",
+     "x": 30,
+     "y": 430,
+     "data": "{\"da-DK\": \"Sig også dagens dato\", \"en-US\": \"Say today's date too\", \"de-DE\": \"Auch das heutige Datum sagen\", \"nl-NL\": \"Ook de datum van vandaag zeggen\", \"fr-FR\": \"Dire aussi la date du jour\", \"es-ES\": \"Decir también la fecha de hoy\", \"it-IT\": \"Dire anche la data di oggi\", \"pt-BR\": \"Dizer também a data de hoje\", \"pt-PT\": \"Dizer também a data de hoje\", \"ca-ES\": \"Dir també la data d'avui\", \"gl-ES\": \"Dicir tamén a data de hoxe\", \"eu-ES\": \"Gaurko data ere esan\"}",
+     "fields": {
+      "KEY": "say_the_date",
+      "KIND": "checkbox",
+      "DEFAULT": "yes",
+      "TEXT": "Say today's date too"
+     }
+    },
+    {
+     "type": "emkay_when_said",
+     "id": "E|Bnkh[A+AAuJd`*.Fu[",
+     "x": 480,
+     "y": 230,
+     "inputs": {
+      "SENTENCES": {
+       "block": {
+        "type": "emkay_sentence",
+        "id": "s!`O5Rzx-O?@#!emOA34",
+        "data": "{\"en-US\": \"what time is it\", \"da-DK\": \"hvad er klokken\", \"de-DE\": \"wie spät ist es\", \"nl-NL\": \"hoe laat is het\", \"fr-FR\": \"quelle heure est-il\", \"es-ES\": \"qué hora es\", \"it-IT\": \"che ore sono\", \"pt-BR\": \"que horas são\", \"pt-PT\": \"que horas são\", \"ca-ES\": \"quina hora és\", \"gl-ES\": \"que hora é\", \"eu-ES\": \"zer ordu da\"}",
+        "fields": {
+         "TEXT": "what time is it"
+        }
+       }
+      },
+      "DO": {
+       "block": {
+        "type": "variables_set",
+        "id": "^RKY=x,JX)[-}w23d;R5",
+        "fields": {
+         "VAR": {
+          "id": "v_time"
+         }
+        },
+        "inputs": {
+         "VALUE": {
+          "block": {
+           "type": "emkay_date_words",
+           "id": "HR^@Nry(PG%@*$/]D:PQ",
+           "fields": {
+            "WHAT": "time"
+           }
+          }
+         }
+        },
+        "next": {
+         "block": {
+          "type": "emkay_say",
+          "id": "%c`5,x99}20K-5vUzoH,",
+          "data": "{\"en-US\": \"It is {time}.\", \"da-DK\": \"Klokken er {time}.\", \"de-DE\": \"Es ist {time}.\", \"nl-NL\": \"Het is {time}.\", \"fr-FR\": \"Il est {time}.\", \"es-ES\": \"Son {time}.\", \"it-IT\": \"Sono {time}.\", \"pt-BR\": \"São {time}.\", \"pt-PT\": \"São {time}.\", \"ca-ES\": \"Són {time}.\", \"gl-ES\": \"Son {time}.\", \"eu-ES\": \"{time} dira.\"}",
+          "fields": {
+           "TEXT": "It is {time}."
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "variables": [
+   {
+    "name": "date",
+    "id": "v_date"
+   },
+   {
+    "name": "time",
+    "id": "v_time"
+   }
+  ]
+ }
+}

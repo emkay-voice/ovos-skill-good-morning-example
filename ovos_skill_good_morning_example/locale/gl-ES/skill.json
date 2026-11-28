@@ -1,0 +1,8 @@
+{
+  "name": "Good morning",
+  "description": "Says good morning and today's date at seven on weekdays – a skill that starts by itself. Whether it says the date is a setting, in the control panel.",
+  "examples": [
+    "que día é hoxe",
+    "que hora é"
+  ]
+}

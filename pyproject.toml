@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-good-morning-example"
+version = "0.1.0"
+description = "Says good morning and today's date at seven on weekdays – a skill that starts by itself. Whether it says the date is a setting, in the control panel."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "emkay", "emkay-blocks"]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "ovos-date-parser",
+]
+
+# how OpenVoiceOS finds the skill: "<skill id>" = "<package>:<class>"
+[project.entry-points."opm.skill"]
+"ovos-skill-good-morning-example.emkay-voice" = "ovos_skill_good_morning_example:GoodMorningSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_good_morning_example"]
+
+[tool.setuptools.package-data]
+ovos_skill_good_morning_example = ["locale/**/*"]

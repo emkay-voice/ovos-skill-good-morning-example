@@ -1,0 +1,17 @@
+{
+  "skillMetadata": {
+    "sections": [
+      {
+        "name": "Settings",
+        "fields": [
+          {
+            "name": "say_the_date",
+            "type": "checkbox",
+            "label": "Say today's date too",
+            "value": "true"
+          }
+        ]
+      }
+    ]
+  }
+}
