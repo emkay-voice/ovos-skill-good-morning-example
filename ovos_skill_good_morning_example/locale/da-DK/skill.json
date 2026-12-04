@@ -4,5 +4,6 @@
   "examples": [
     "hvilken dag er det",
     "hvad er klokken"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-good-morning-example/main/icon.png"
 }

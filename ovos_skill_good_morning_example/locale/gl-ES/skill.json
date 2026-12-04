@@ -4,5 +4,6 @@
   "examples": [
     "que día é hoxe",
     "que hora é"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-good-morning-example/main/icon.png"
 }
