@@ -27,4 +27,4 @@ Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-good-morning-ex
 packages = ["ovos_skill_good_morning_example"]
 
 [tool.setuptools.package-data]
-ovos_skill_good_morning_example = ["locale/**/*"]
+ovos_skill_good_morning_example = ["locale/**/*", "media/*", "faces/*", "*.json"]
