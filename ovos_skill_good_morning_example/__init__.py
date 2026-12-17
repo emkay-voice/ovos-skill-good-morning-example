@@ -78,7 +78,7 @@ def _page_show(skill, nodes):
     skill.gui["page"] = {"format": "ovos-page/1", "align": "top", "children": tidy(nodes)}
     # for a screen that doesn't know pages: the heading and the texts
     skill.gui["title"] = next((n["text"] for n in flat if n.get("type") == "heading"), "")
-    skill.gui["text"] = "\n".join(n["text"] for n in flat if n.get("type") in ("text", "big"))
+    skill.gui["text"] = "\n".join(n["text"] for n in flat if n.get("type") in ("text", "big", "markdown"))
     if not getattr(skill, "_page_taps", None):
         skill._page_taps = {"words": "", "at": 0.0}
 
